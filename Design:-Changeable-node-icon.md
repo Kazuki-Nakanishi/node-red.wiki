@@ -7,22 +7,22 @@ This is the design note to realize the above requirement.
 
 **Before**
 
-<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/mqtt_before.png" width=70% height=70% alt="mqtt before">
+<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/mqtt_before.png" width=80% height=80% alt="mqtt before">
 
 
 **After** (Although this image uses the icons of Font Awesome, I want to use a picture of actual devices.)
 
-<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/mqtt_after.png" width=70% height=70% alt="mqtt after">
+<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/mqtt_after.png" width=80% height=80% alt="mqtt after">
 
 ### Use case 2: Use icons with different colors for comment nodes to express which one is important and which one is not.
 
 **Before**
 
-<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/comment_before.png" width=50% height=50% alt="comment before">
+<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/comment_before.png" width=60% height=60% alt="comment before">
 
 **After** 
 
-<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/comment_after.png" width=50% height=50% alt="comment after">
+<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/comment_after.png" width=60% height=60% alt="comment after">
 
 
 ### Use case 3: The icons of all function nodes on a workspace are same although each function node does a different thing.  A user can choose an appropriate icon for each node with this feature.
@@ -41,7 +41,7 @@ Necessary actions to realize this proposal:
   - chooses an icon with the interface below on an edit node dialog.
     - Proposal 1a: **"Manage palette" interface**
 
-    <img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/select_icon_1.png" width=50% height=50% alt="select icon">
+    <img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/select_icon_1.png" width=70% height=70% alt="select icon">
 
     - Proposal 1b: **Icon tile**
 
@@ -69,13 +69,13 @@ pros/cons
   - pros: Keep the number of tabs on a node setting dialog.
   - cons: The current UI of "port labels" tab needs to be changed.
 
-<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/node_properties_1.png" width=50% height=50% alt="UI design 1">
+<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/node_properties_1.png" width=70% height=70% alt="UI design 1">
 
 2. Add a new "appearances" tab side by side with "node properties" and "port labels".
   - pros: This feature does not affect the current "port labels" tab.
   - cons: A number of tabs becomes larger.
 
-<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/node_properties_2.png" width=50% height=50% alt="UI design 2">
+<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/node_properties_2.png" width=70% height=70% alt="UI design 2">
 
 ## Design (miscellaneous)
 - Naming rule for npm packages that contain only icon files
