@@ -1,12 +1,8 @@
-
-
-
-# Design: Changeable node icon
 User can deploy multiple nodes with a same type on a workspace.  Although all of those nodes show a same icon, a user may want to change an icon for each node in some cases.
 This is the design note to realize the above requirement.
 
 ## Use Cases
-### Use case 1: Change the icon of mqtt node to the photo of an actual device so that a user can recognize which device sends data to the mqtt node at a glance.
+### Use case 1: Change the icon of mqtt node to the picture of an actual device so that a user can recognize which device sends data to the mqtt node at a glance.
 - similar nodes: http, websocket, tcp/udp
 
 **Before**
@@ -14,7 +10,7 @@ This is the design note to realize the above requirement.
 <img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/mqtt_before.png" width=50% height=50% alt="mqtt before">
 
 
-**After** (ALthough this image uses the icons of Font Awesome, I want to use a photo of actual devices.)
+**After** (ALthough this image uses the icons of Font Awesome, I want to use a picture of actual devices.)
 
 <img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/mqtt_after.png" width=50% height=50% alt="mqtt after">
 
