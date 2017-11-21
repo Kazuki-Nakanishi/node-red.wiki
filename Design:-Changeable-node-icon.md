@@ -8,9 +8,9 @@ This feature allows a node to dynamically change its icon based on its configura
 Currently when you change the `Repeat` type of inject node from `none` to `interval`, a special mark is shown after node name.
 You can also change a node icon with this feature by changing an icon definition from the fixed file name to a function.
 
-none: <img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/timestamp_1.png" width=20% height=20% alt="timestamp_none">
+none: <img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/timestamp_1.png" width=40% height=40% alt="timestamp_none">
 
-interval: <img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/timestamp_2.png" width=22% height=22% alt="timestamp_interval">
+interval: <img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/timestamp_2.png" width=40% height=40% alt="timestamp_interval">
 
 The sample code is:
 
@@ -39,22 +39,22 @@ This would override the icon specified by the node definition.
 
 **Before**
 
-<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/mqtt_before.png" width=40% height=40% alt="mqtt before">
+<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/mqtt_before.png" width=60% height=60% alt="mqtt before">
 
 
 **After** (Although this image uses the icons of Font Awesome, I want to use a picture of actual devices.)
 
-<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/mqtt_after.png" width=40% height=40% alt="mqtt after">
+<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/mqtt_after.png" width=60% height=60% alt="mqtt after">
 
 #### Use case 2: Use icons with different colors for comment nodes to express which one is important and which one is not.
 
 **Before**
 
-<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/comment_before.png" width=40% height=40% alt="comment before">
+<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/comment_before.png" width=60% height=60% alt="comment before">
 
 **After** 
 
-<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/comment_after.png" width=40% height=40% alt="comment after">
+<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/comment_after.png" width=60% height=60% alt="comment after">
 
 
 #### Use case 3: The icons of all function nodes on a workspace are same although each function node does a different thing.  A user can choose an appropriate icon for each node with this feature.
@@ -78,11 +78,11 @@ Necessary actions to realize this proposal:
   - chooses an icon with the interface below on an edit node dialog.
     - Proposal 1a: **"Manage palette" interface**
 
-<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/select_icon_1.png" width=30% height=30% alt="select icon">
+<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/select_icon_1.png" width=60% height=60% alt="select icon">
 
 ### Proposal 3: Icon tile
 
-<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/select_icon_2.png" width=20% height=20% alt="select icon">
+<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/select_icon_2.png" width=60% height=60% alt="select icon">
 
 pros/cons
 - pros: A user can install icon files in the same way of node installation.
