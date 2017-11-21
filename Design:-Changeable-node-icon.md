@@ -8,9 +8,9 @@ This feature allows a node to dynamically change its icon based on its configura
 Currently when you change the `Repeat` type of inject node from `none` to `interval`, a special mark is shown after node name.
 You can also change a node icon with this feature by changing an icon definition from the fixed file name to a function.
 
-none: <img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/timestamp_1.png" width=40% height=40% alt="timestamp_none">
+none: <img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/timestamp_1.png" width=20% height=40% alt="timestamp_none">
 
-interval: <img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/timestamp_2.png" width=40% height=40% alt="timestamp_interval">
+interval: <img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/timestamp_2.png" width=20% height=40% alt="timestamp_interval">
 
 The sample code is:
 
@@ -82,7 +82,7 @@ Necessary actions to realize this proposal:
 
 ### Proposal 3: Icon tile
 
-<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/select_icon_2.png" width=60% height=60% alt="select icon">
+<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/select_icon_2.png" width=40% height=40% alt="select icon">
 
 pros/cons
 - pros: A user can install icon files in the same way of node installation.
