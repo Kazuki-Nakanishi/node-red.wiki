@@ -86,9 +86,7 @@ Necessary actions to realize this proposal:
   - specifies **URL** of an icon file on an edit node dialog.
 
 ## Select icon
-User can select an icon on the node settings tab.
-
-<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/node_settings.png" width=70% height=70% alt="node settings">
+User can select an icon on the node settings tab.  Once you click `OK` button, the node icon will change.
 
 ## Unknown icon
 There are two cases that cause unknown icon.
