@@ -68,15 +68,11 @@ Node-RED may have to support not only one of them but also some of them.
 ### Proposal 1: Simple input type
 select box or text input is a good starting point.
 
-### Proposal 2: Utilize palette interface
+### Proposal 2: Icon tile
 
-<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/select_icon_1.png" width=60% height=60% alt="select icon">
+<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/select_icon_2.png" width=30% height=30% alt="select icon">
 
-### Proposal 3: Icon tile
-
-<img src="https://github.com/Kazuki-Nakanishi/node-red/wiki/changeable_node_icon/select_icon_2.png" width=40% height=40% alt="select icon">
-
-### Proposal 4: Specify URL of icon file
+### Proposal 3: Specify URL of icon file
 As some Node-RED servers have no internet connection such as Raspberry Pi, this proposal may not be chosen.
 
 Necessary actions to realize this proposal:
